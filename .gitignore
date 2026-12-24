@@ -1,0 +1,13 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+.shards/
+*.dwarf
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+*.log
